@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/1번-폰 호석만" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/2번-계보 복원가 호석" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/3번-짠돌이 호석" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/4번-호석이 두 마리 치킨" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/5번-광부 호석" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

@@ -1,0 +1,20 @@
+# 입력 받기
+N, K = map(int, input().split())
+# 예: 입력 "7 3" → N=7, K=3
+
+# 1부터 N까지 리스트 생성
+lst = list(range(1, N + 1))
+# 예: N=7 → lst=[1,2,3,4,5,6,7]
+
+ans = []  # 제거된 순서를 저장할 리스트
+past_idx = 0  # 이전 제거 인덱스
+
+for i in range(N):
+    # 다음 제거할 인덱스 계산 (원형 구조)
+    target_idx = (past_idx + K - 1) % len(lst)
+    ans.append(lst.pop(target_idx))  # 리스트에서 제거 후 ans에 추가
+    past_idx = target_idx  # 제거한 인덱스를 다음 계산에 사용
+
+# 결과 출력
+# ans 리스트를 문자열로 변환하고, "<1, 2, 3, ...>" 형태로 출력
+print("<" + ", ".join(map(str, ans)) + ">")

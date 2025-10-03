@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/1068-트리" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/11725-트리의 부모 찾기" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/1240-노드 사이의 거리" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/14267-회사 문화 1" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/15681-트리와 쿼리" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/15900-나무 탈출" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/1991-트리 순회" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/20364-부동산 다툼" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/3584-가장 가까운 공통 조상" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/4803-트리" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/5639-이진 검색 트리" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/문제별 코드/9489-사촌" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

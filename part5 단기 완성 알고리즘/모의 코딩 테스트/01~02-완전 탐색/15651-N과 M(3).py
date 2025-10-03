@@ -1,0 +1,29 @@
+import sys
+
+# n: 1~n까지 숫자, m: 뽑는 개수
+n, m = map(int, sys.stdin.readline().split(' '))
+# 예: n=3, m=2 → 1~3 중 2개 뽑아 순열(중복 가능)
+
+# 선택된 숫자를 저장할 배열
+selected = [0 for _ in range(m)]
+# 예: m=2 → selected = [0,0]
+
+# 재귀 함수 정의: k번째 위치에 숫자 선택
+def rec_func(k):
+    """
+    k: 현재 선택할 위치 (0~m-1)
+    """
+    if k == m:
+        # m개를 다 선택했으면 출력
+        for x in selected:
+            sys.stdout.write(str(x) + ' ')
+        sys.stdout.write('\n')
+    else:
+        # 후보 숫자는 1~n 모두 가능 (중복 허용)
+        for cand in range(1, n + 1):
+            selected[k] = cand     # k번째에 숫자 cand 선택
+            rec_func(k + 1)        # 다음 위치 선택 재귀 호출
+            selected[k] = 0        # 선택 취소 (백트래킹)
+
+# 재귀 시작: 첫 번째 위치
+rec_func(0)
